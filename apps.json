@@ -6,7 +6,7 @@
     "url": "https://claude.ai/artifact/Bx1Jmst3aSGVD38GjBGcNx",
     "description": "",
     "updatedAt": "",
-    "status": "",
+    "status": "프로토타입",
     "note": "",
     "icon": "완"
   },
@@ -23,25 +23,25 @@
   },
   {
     "id": "3",
-    "name": "키보드필사",
+    "name": "동기부여 키보드 필사",
     "category": "앱",
-    "url": "https://claude.ai/artifact/3p1oUm1yYGm1o14nMLCVxr",
+    "url": "https://play.google.com/store/apps/details?id=com.jkim.pilsa",
     "description": "",
     "updatedAt": "",
-    "status": "",
-    "note": "",
-    "icon": "키"
+    "status": "비공개 테스트",
+    "note": "테스터만 설치 가능",
+    "icon": "⌨️"
   },
   {
     "id": "4",
-    "name": "스트레스 두더지",
+    "name": "스트레스두더지",
     "category": "게임",
-    "url": "https://stress-mole.netlify.app",
+    "url": "https://play.google.com/store/apps/details?id=app.netlify.stress_mole.twa",
     "description": "",
     "updatedAt": "",
-    "status": "",
-    "note": "",
-    "icon": "스"
+    "status": "Google Play 출시",
+    "note": "누구나 설치 가능",
+    "icon": "🦫"
   },
   {
     "id": "5",
@@ -50,7 +50,7 @@
     "url": "https://claude.ai/artifact/5BZcLrx5BEwGAJbEatfpYW",
     "description": "",
     "updatedAt": "",
-    "status": "",
+    "status": "프로토타입",
     "note": "",
     "icon": "복"
   },
@@ -61,7 +61,7 @@
     "url": "https://claude.ai/artifact/1aGQxhEwZRaPzC6CPu4qF1",
     "description": "",
     "updatedAt": "",
-    "status": "",
+    "status": "프로토타입",
     "note": "",
     "icon": "진"
   },
@@ -72,7 +72,7 @@
     "url": "https://claude.ai/artifact/PDanMjFDDTs2NoT48J4kDg",
     "description": "",
     "updatedAt": "",
-    "status": "",
+    "status": "프로토타입",
     "note": "",
     "icon": "심"
   },
@@ -83,7 +83,7 @@
     "url": "https://claude.ai/artifact/1q54GHSTV8B6VXTDhmW3YL",
     "description": "",
     "updatedAt": "",
-    "status": "",
+    "status": "프로토타입",
     "note": "",
     "icon": "부"
   },
@@ -94,7 +94,7 @@
     "url": "https://claude.ai/artifact/JqMohtzMeprSf52fnuNbS9",
     "description": "",
     "updatedAt": "",
-    "status": "",
+    "status": "프로토타입",
     "note": "",
     "icon": "헤"
   },
@@ -105,7 +105,7 @@
     "url": "https://claude.ai/artifact/4SedYJ3PR56Q7DiKTyueMs",
     "description": "",
     "updatedAt": "",
-    "status": "",
+    "status": "프로토타입",
     "note": "",
     "icon": "사"
   },
@@ -116,20 +116,20 @@
     "url": "https://claude.ai/artifact/Lxq7rCvUJRzePHSDB96GSW",
     "description": "",
     "updatedAt": "",
-    "status": "",
+    "status": "프로토타입",
     "note": "",
     "icon": "샀"
   },
   {
     "id": "12",
-    "name": "100일만 하기 앱",
+    "name": "100일 목표보드",
     "category": "앱",
-    "url": "https://claude.ai/artifact/1E4PVyrnimNUdW5UiKrnJx",
+    "url": "https://play.google.com/store/apps/details?id=com.ideaspray.goalboard100",
     "description": "",
     "updatedAt": "",
-    "status": "",
-    "note": "",
-    "icon": "1"
+    "status": "비공개 테스트",
+    "note": "테스터만 설치 가능",
+    "icon": "🎯"
   },
   {
     "id": "13",
@@ -138,7 +138,7 @@
     "url": "https://claude.ai/artifact/FBQkdVhNwzLLaRV4Sjx63D",
     "description": "",
     "updatedAt": "",
-    "status": "",
+    "status": "프로토타입",
     "note": "",
     "icon": "댕"
   },
@@ -149,7 +149,7 @@
     "url": "https://claude.ai/artifact/Uoke2xxz13Q2VwMoMoBQi9",
     "description": "",
     "updatedAt": "",
-    "status": "",
+    "status": "프로토타입",
     "note": "",
     "icon": "졸"
   },
@@ -160,7 +160,7 @@
     "url": "https://claude.ai/artifact/4M57wNHsubBUviPmuAQU2Y",
     "description": "",
     "updatedAt": "",
-    "status": "",
+    "status": "프로토타입",
     "note": "",
     "icon": "고"
   },
@@ -171,20 +171,20 @@
     "url": "https://claude.ai/artifact/78KmWDMU8v8kbdWCpjvAsA",
     "description": "",
     "updatedAt": "",
-    "status": "",
+    "status": "프로토타입",
     "note": "",
     "icon": "김"
   },
   {
     "id": "17",
-    "name": "낙서장 앱",
+    "name": "쉬운 낙서장",
     "category": "앱",
-    "url": "https://claude.ai/artifact/Ms9aAbyFEAe2us7MiayDTg",
+    "url": "https://play.google.com/store/apps/details?id=com.ideaspray.easydoodle",
     "description": "",
     "updatedAt": "",
-    "status": "",
-    "note": "",
-    "icon": "낙"
+    "status": "비공개 테스트",
+    "note": "테스터만 설치 가능",
+    "icon": "✏️"
   },
   {
     "id": "18",
@@ -193,7 +193,7 @@
     "url": "https://claude.ai/artifact/VhM2hJa6a6Pw3F1Y5hgVS8",
     "description": "",
     "updatedAt": "",
-    "status": "",
+    "status": "프로토타입",
     "note": "",
     "icon": "미"
   },
@@ -215,20 +215,20 @@
     "url": "https://claude.ai/artifact/AUR1x8bgEzQbsoBWtoroJP",
     "description": "",
     "updatedAt": "",
-    "status": "",
+    "status": "프로토타입",
     "note": "",
     "icon": "운"
   },
   {
     "id": "21",
-    "name": "지우개 따먹기",
-    "category": "앱",
-    "url": "https://claude.ai/artifact/2M5Wuwe8JnQBEPw6GmWyoM",
+    "name": "지우개 배틀",
+    "category": "게임",
+    "url": "https://play.google.com/store/apps/details?id=com.jkim.eraserbattle",
     "description": "",
     "updatedAt": "",
-    "status": "",
-    "note": "",
-    "icon": "지"
+    "status": "비공개 테스트",
+    "note": "테스터만 설치 가능",
+    "icon": "🧽"
   },
   {
     "id": "22",
@@ -237,20 +237,20 @@
     "url": "https://somssi-gotgan.aspirinvk.workers.dev/",
     "description": "",
     "updatedAt": "",
-    "status": "",
+    "status": "프로토타입",
     "note": "",
     "icon": "솜"
   },
   {
     "id": "23",
-    "name": "뭄뭄카메라 무음카메라",
+    "name": "뭄뭄카메라 - 셔터음 없는 무음 카메라",
     "category": "앱",
-    "url": "https://claude.ai/artifact/6YM6dogSm5KZCC1w9kqbhK",
+    "url": "https://play.google.com/store/apps/details?id=com.jkim.silentcam",
     "description": "",
     "updatedAt": "",
-    "status": "",
-    "note": "",
-    "icon": "뭄"
+    "status": "비공개 테스트",
+    "note": "테스터만 설치 가능",
+    "icon": "📷"
   },
   {
     "id": "24",
@@ -259,7 +259,7 @@
     "url": "https://claude.ai/artifact/U7Q4r3UUKL5o3srXeHj3qT",
     "description": "",
     "updatedAt": "",
-    "status": "",
+    "status": "프로토타입",
     "note": "",
     "icon": "어"
   },
@@ -270,7 +270,7 @@
     "url": "https://claude.ai/artifact/HxDZaQWY1EXvJMQDJHsHMF",
     "description": "",
     "updatedAt": "",
-    "status": "통합됨",
+    "status": "프로토타입",
     "note": "진료노트에 통합",
     "icon": "시"
   },
@@ -281,7 +281,7 @@
     "url": "https://claude.ai/artifact/GYS1hmjPyZZsVtjmAAfJG4",
     "description": "",
     "updatedAt": "",
-    "status": "",
+    "status": "프로토타입",
     "note": "",
     "icon": "동"
   },
@@ -292,20 +292,20 @@
     "url": "https://claude.ai/artifact/My66yrTLr8Pgx4Q8vXZpiY",
     "description": "",
     "updatedAt": "",
-    "status": "",
+    "status": "프로토타입",
     "note": "",
     "icon": "사"
   },
   {
     "id": "28",
-    "name": "알람스크럽",
+    "name": "알람스크럽: 닦아야 꺼지는 알람",
     "category": "앱",
-    "url": "https://claude.ai/artifact/AftStHpnzvNigK6MnV3DUb",
+    "url": "https://play.google.com/store/apps/details?id=com.ideaspray.alarmscrub",
     "description": "",
     "updatedAt": "",
-    "status": "",
-    "note": "",
-    "icon": "알"
+    "status": "비공개 테스트",
+    "note": "테스터만 설치 가능",
+    "icon": "🧽"
   },
   {
     "id": "29",
@@ -314,7 +314,7 @@
     "url": "",
     "description": "간단하게 식단관리 칼로리 계산",
     "updatedAt": "",
-    "status": "",
+    "status": "프로토타입",
     "note": "",
     "icon": "식"
   },
@@ -325,7 +325,7 @@
     "url": "",
     "description": "",
     "updatedAt": "",
-    "status": "",
+    "status": "프로토타입",
     "note": "",
     "icon": "작"
   },
@@ -336,7 +336,7 @@
     "url": "https://claude.ai/artifact/RfgyvSfKPVSwo731pfzXVQ",
     "description": "",
     "updatedAt": "",
-    "status": "",
+    "status": "프로토타입",
     "note": "",
     "icon": "모"
   },
@@ -347,7 +347,7 @@
     "url": "https://claude.ai/artifact/YPfaQGWJxg84QZCww8uGBk",
     "description": "",
     "updatedAt": "",
-    "status": "",
+    "status": "프로토타입",
     "note": "",
     "icon": "할"
   },
@@ -358,7 +358,7 @@
     "url": "https://claude.ai/artifact/WFxAAUzXJsLhZRL72mzhEy",
     "description": "",
     "updatedAt": "",
-    "status": "",
+    "status": "프로토타입",
     "note": "",
     "icon": "음"
   },
@@ -369,7 +369,7 @@
     "url": "https://claude.ai/artifact/3gxVf9xVvsCkA3D4Ay5yNC",
     "description": "",
     "updatedAt": "",
-    "status": "",
+    "status": "프로토타입",
     "note": "",
     "icon": "패"
   },
@@ -380,7 +380,7 @@
     "url": "https://claude.ai/artifact/JMLp6RLJGtAWyv7vUbqH8P",
     "description": "",
     "updatedAt": "",
-    "status": "",
+    "status": "프로토타입",
     "note": "",
     "icon": "면"
   },
@@ -391,7 +391,7 @@
     "url": "https://claude.ai/artifact/1jXKEmr1KHBmcM8LzAqyEe",
     "description": "",
     "updatedAt": "",
-    "status": "",
+    "status": "프로토타입",
     "note": "",
     "icon": "유"
   },
@@ -399,12 +399,12 @@
     "id": "37",
     "name": "호흡명상",
     "category": "앱",
-    "url": "https://claude.ai/artifact/WGS3CSxuQCAsJEM9QNBfTT",
+    "url": "https://play.google.com/store/apps/details?id=com.jkim.breathmeditation",
     "description": "",
     "updatedAt": "",
-    "status": "",
-    "note": "",
-    "icon": "호"
+    "status": "비공개 테스트",
+    "note": "테스터만 설치 가능",
+    "icon": "🌬️"
   },
   {
     "id": "38",
@@ -413,8 +413,19 @@
     "url": "https://claude.ai/artifact/7q8VexpsbacR5yJWyMaDMX",
     "description": "",
     "updatedAt": "",
-    "status": "",
+    "status": "프로토타입",
     "note": "",
     "icon": "아"
+  },
+  {
+    "id": "gp-39",
+    "name": "알람비서:말로쉽게입력",
+    "category": "앱",
+    "url": "https://play.google.com/store/apps/details?id=com.ideaspray.voicealarm",
+    "description": "",
+    "updatedAt": "",
+    "status": "비공개 테스트",
+    "note": "테스터만 설치 가능",
+    "icon": "⏰"
   }
 ]
