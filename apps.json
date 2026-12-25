@@ -433,5 +433,38 @@
     "note": "테스터만 설치 가능",
     "icon": "⏰",
     "image": "https://d13k46lqgoj3d6.cloudfront.net/2026/12/24/2026-12-24-1798103048355.webp?w=300&f=avif"
+  },
+  {
+    "id": "39",
+    "name": "동물매칭 카메라",
+    "category": "앱",
+    "url": "https://claude.ai/artifact/Aph9WnvCp6j6a3GVJWh8sm",
+    "description": "",
+    "updatedAt": "",
+    "status": "프로토타입",
+    "note": "",
+    "icon": "동"
+  },
+  {
+    "id": "40",
+    "name": "사진궁합",
+    "category": "앱",
+    "url": "https://play.google.com/store/apps/details?id=com.ideaspray.photochemistry",
+    "description": "두 사람 얼굴 사진으로 보는 관상 궁합. 오행 얼굴형과 이목구비 비율을 재서 점수와 풀이를 보여 줍니다.",
+    "updatedAt": "",
+    "status": "비공개 테스트",
+    "note": "테스터만 설치 가능",
+    "icon": "📸"
+  },
+  {
+    "id": "42",
+    "name": "한끼핏",
+    "category": "앱",
+    "url": "https://aspirinvk-dev.github.io/mealfit/",
+    "description": "한 끼 식사의 식단을 간편하게 설계해 보세요.",
+    "updatedAt": "",
+    "status": "프로토타입",
+    "note": "",
+    "icon": "한"
   }
 ]
