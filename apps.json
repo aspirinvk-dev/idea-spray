@@ -41,7 +41,8 @@
     "updatedAt": "",
     "status": "Google Play 출시",
     "note": "누구나 설치 가능",
-    "icon": "🦫"
+    "icon": "🦫",
+    "image": "https://d13k46lqgoj3d6.cloudfront.net/2026/12/24/2026-12-24-1798102774577.webp?w=300&f=avif"
   },
   {
     "id": "5",
@@ -129,7 +130,8 @@
     "updatedAt": "",
     "status": "비공개 테스트",
     "note": "테스터만 설치 가능",
-    "icon": "🎯"
+    "icon": "🎯",
+    "image": "https://d13k46lqgoj3d6.cloudfront.net/2026/12/24/2026-12-24-1798102959374.webp?w=300&f=avif"
   },
   {
     "id": "13",
@@ -250,7 +252,8 @@
     "updatedAt": "",
     "status": "비공개 테스트",
     "note": "테스터만 설치 가능",
-    "icon": "📷"
+    "icon": "📷",
+    "image": "https://d13k46lqgoj3d6.cloudfront.net/2026/12/24/2026-12-24-1798103285220.webp?w=300&f=avif"
   },
   {
     "id": "24",
@@ -305,7 +308,8 @@
     "updatedAt": "",
     "status": "비공개 테스트",
     "note": "테스터만 설치 가능",
-    "icon": "🧽"
+    "icon": "🧽",
+    "image": "https://d13k46lqgoj3d6.cloudfront.net/2026/12/19/2026-12-19-1797696024006.webp?w=300&f=avif"
   },
   {
     "id": "29",
@@ -404,7 +408,8 @@
     "updatedAt": "",
     "status": "비공개 테스트",
     "note": "테스터만 설치 가능",
-    "icon": "🌬️"
+    "icon": "🌬️",
+    "image": "https://d13k46lqgoj3d6.cloudfront.net/2026/12/24/2026-12-24-1798102914777.webp?w=300&f=avif"
   },
   {
     "id": "38",
@@ -426,6 +431,7 @@
     "updatedAt": "",
     "status": "비공개 테스트",
     "note": "테스터만 설치 가능",
-    "icon": "⏰"
+    "icon": "⏰",
+    "image": "https://d13k46lqgoj3d6.cloudfront.net/2026/12/24/2026-12-24-1798103048355.webp?w=300&f=avif"
   }
 ]
